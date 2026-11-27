@@ -13083,14 +13083,14 @@
         {
           "files": [
             {
-              "blob": "d15ddad6d37bdf39cf778a67d934fe2d958946e1",
+              "blob": "0b9af6a2ccbf77528a68b3d6989b2235c0b27b02",
               "path": "ZZZ_YoYo87Terminal/ModInfo.xml",
               "size": 426
             },
             {
-              "blob": "eb78919bca25c46869dd8ca86890c5327bb82410",
+              "blob": "141e34e86f2acbb63a5c59e6eacb3e4237e5198d",
               "path": "ZZZ_YoYo87Terminal/YoYo87Terminal.dll",
-              "size": 211456
+              "size": 208896
             },
             {
               "blob": "a3eb2477403fb23e9b0f602836deaff534d880ee",
@@ -13115,7 +13115,7 @@
           }
         }
       ],
-      "version": "0.17.0",
+      "version": "0.17.1",
       "whenUnavailable": "defer"
     },
     {
@@ -13616,7 +13616,7 @@
       "whenUnavailable": "defer"
     }
   ],
-  "published": "Tue, 10 Nov 2026 12:06:38 GMT",
+  "published": "Fri, 27 Nov 2026 03:26:35 GMT",
   "schema": 3,
   "season": {
     "id": "w3z-trial",
@@ -13633,7 +13633,7 @@
     "title": "七日殺・戰爭之王",
     "vpnName": "Tailscale"
   },
-  "serial": 1794312398,
+  "serial": 1795749995,
   "tool": {
     "note": "小包顯示版本號，這次有換新的會標「剛更新」與舊→新版本",
     "sha256": "8dca8238fbfb0cf21b8c613688ec645cd27905f1f171ca3ad2cca659acc1ad3b",
